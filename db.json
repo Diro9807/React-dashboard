@@ -1,0 +1,31 @@
+{
+  "clientes": [
+    {
+      "id": 1,
+      "nombre": "Jordi",
+      "email": "j@gmail.com"
+    },
+    {
+      "id": 2,
+      "nombre": "Marc",
+      "email": "m@gmail.com"
+    },
+    {
+      "nombre": "Jesús",
+      "email": "je@gmail.com",
+      "id": "bf693d1f-e97c-4b16-8aca-7079bf16a40e"
+    },
+    {
+      "nombre": "Pepe",
+      "email": "p@gmail.com",
+      "telefono": "612 345 678",
+      "id": "23f1f0d5-4a4c-4eae-ac20-d90f4634142f"
+    },
+    {
+      "nombre": "Pol",
+      "email": "po@gmail.com",
+      "telefono": "222333444",
+      "id": "8c9ed1b4-9baa-4c0d-8ee3-8fc3a9669160"
+    }
+  ]
+}
